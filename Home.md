@@ -4,7 +4,7 @@ De opdrachtgevers hebben het VIVET-programmateam verzocht om zich in 2019 te ric
 ##  1) het inrichten van het samenwerkingsverband
 ##  2) de volgende activiteiten (in volgorde van prioriteit):
 
-A. Gebiedsgerichte ontsluiting energie-infrastructuur
+A. [A.-Gebiedsgerichte-ontsluiting-energie-infrastructuur](https://github.com/Geonovum/VIVET-Werkomgeving/wiki/A.-Gebiedsgerichte-ontsluiting-energie-infrastructuur)
 
 B. Overzicht bekende warmtebronnen
 
